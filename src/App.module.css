@@ -1,0 +1,20 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* Centraliza verticalmente e horizontalmente */
+  padding: 20px;
+}
+
+.tituloPrincipal {
+  font-family: 'Arial', sans-serif;
+  color: #f8fafc; /* Texto claro */
+  margin-bottom: 30px;
+  font-size: 2.25rem;
+  text-align: center;
+}
+
+.container {
+  background: linear-gradient(180deg, rgba(82, 51, 51, 0.02), rgb(32, 10, 54));
+}

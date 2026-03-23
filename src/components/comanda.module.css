@@ -1,0 +1,71 @@
+.recibo {
+  background-color: #261d30; /* card escuro */
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 26px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+}
+
+.cabecalho {
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+.lista {
+  list-style: none; /* Remove as bolinhas da lista */
+  margin-bottom: 20px;
+}
+
+.itemLista {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  color: #dbeafe;
+}
+
+.nomeQuantidade {
+  display: flex;
+  gap: 10px;
+}
+
+.linhaDivisoria {
+  border: none;
+  border-top: 1px dashed rgba(255,255,255,0.04);
+  margin: 14px 0;
+}
+
+.totalDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.taxaDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom:10px;
+}
+
+.valorTotal {
+  color: #fbbf24; /* Tom dourado para destaque */
+}
+
+.taxaTotal {
+  font-weight: bold;
+}
+
+.recibo h2, .recibo p, .recibo span, .recibo li {
+  color: #e6eef6;
+}
+
+.nomeQuantidade span {
+  opacity: 0.9;
+}
